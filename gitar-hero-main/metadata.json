@@ -1,0 +1,6 @@
+{
+  "name": "Beat MP3",
+  "description": "Game rhythm musik 5 jalur futuristik dengan analisis beat & tempo otomatis dari file MP3 lokal, editor chart, dan dukungan controller Bluetooth/USB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
